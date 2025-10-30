@@ -1,0 +1,28 @@
+/* Styles for Dashboard page */
+.dashboard-page {
+  background: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+.dashboard-page h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.dashboard-page p {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+.dashboard-page ul {
+  margin-top: 1rem;
+}
+.dashboard-page li {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+}
